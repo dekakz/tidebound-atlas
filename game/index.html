@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEBOUND ATLAS — every bell floods one valley and drains another</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b2a3a;height:100%;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#164e63,#081c28 75%)}
+  canvas{display:block;box-shadow:0 18px 60px rgba(0,0,0,.55);border-radius:6px;background:#79c7e3}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script src="src/worldgen-landmarks-settlements.js"></script>
+<script src="src/tide-bell-flood-system.js"></script>
+<script src="src/route-beacons-and-shrine-tasks.js"></script>
+<script src="src/player-and-sailcart-vehicle.js"></script>
+<script src="src/audio-synth-bells-and-wind.js"></script>
+<script src="src/input-keyboard-and-mouse.js"></script>
+<script src="src/render-horizon-and-terrain.js"></script>
+<script src="src/render-character-vehicle-and-npcs.js"></script>
+<script src="src/hud-minimap-and-task-banner.js"></script>
+<script src="src/full-map-screen.js"></script>
+<script src="src/main-loop-and-screens.js"></script>
+</body>
+</html>
